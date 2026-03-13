@@ -6,7 +6,7 @@ export default function SearchPage() {
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col">
       <header className="bg-white border-b shadow-sm sticky top-0 z-20">
-        <div className="container mx-auto px-6 py-4">
+        <div className="container mx-auto px-5 py-4">
           <h1 className="text-2xl font-black text-blue-600 mb-4">
             HotelFinder
           </h1>
