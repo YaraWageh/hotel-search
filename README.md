@@ -27,6 +27,7 @@ A scalable, performance-optimized Hotel Search Interface built with Next.js (App
    ```bash
    npm install
    npm install leaflet react-leaflet @types/leaflet
+   npm install react-error-boundary
    ```
 2. **Run the development server:**
    ```bash
